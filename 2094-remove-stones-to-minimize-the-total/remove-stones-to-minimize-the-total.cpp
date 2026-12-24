@@ -9,11 +9,9 @@ public:
         }
 
         while (k--) {
-            auto it = prev(st.end());
+            int s = *st.rbegin();
 
-            int s = *it;
-
-            st.erase(it);
+            st.erase(prev(st.end()));
             st.insert(s - s / 2);
         }
 
